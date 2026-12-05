@@ -15,8 +15,8 @@
 
 Summary:	GNOME Document viewer
 Name:		evince
-Version:	49.alpha.1
-Release:	3
+Version:	49.alpha.2
+Release:	1
 License:	GPLv2+ and GFDL+
 Group:		Graphical desktop/GNOME
 Url:		https://www.gnome.org
@@ -131,8 +131,8 @@ This is the GNOME Document viewer library, the shared parts of evince.
 %autosetup -n %{name}-%{version} -p1
 
 # Fix build with GTK 4.24+
-sed -i 's|#include <gdk/gdkkeysyms.h>|#include <gdk/gdk.h>|' \
-    libview/ev-view-presentation.c
+#sed -i 's|#include <gdk/gdkkeysyms.h>|#include <gdk/gdk.h>|' \
+#    libview/ev-view-presentation.c
 
 %build
 
