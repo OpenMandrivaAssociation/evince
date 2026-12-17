@@ -15,7 +15,7 @@
 
 Summary:	GNOME Document viewer
 Name:		evince
-Version:	49.alpha.2
+Version:	49.alpha.3
 Release:	1
 License:	GPLv2+ and GFDL+
 Group:		Graphical desktop/GNOME
@@ -186,6 +186,7 @@ This is the GNOME Document viewer library, the shared parts of evince.
 %{_datadir}/metainfo/org.gnome.Evince.metainfo.xml
 %{_datadir}/metainfo/%{name}*.metainfo.xml
 %{_datadir}/dbus-1/services/org.gnome.Evince.Daemon.service
+%{_datadir}/dbus-1/services/org.gnome.evince.Daemon.service
 %{_userunitdir}/org.gnome.Evince.service
 
 %if %{build_dvi}
